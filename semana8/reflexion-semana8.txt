@@ -1,0 +1,10 @@
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas que usan comunidades o procesos participativos?
+
+Para mí, la seguridad en estas plataformas es el motor que sostiene la confianza de la gente.
+Cuando gestionas un espacio de participación, manejas algo sagrado: la voz y los datos de la comunidad.
+Si no limitas el acceso a información sensible ni evitas exponer datos personales, los usuarios se marcharán por miedo.
+Además, un hackeo que altere una votación destruye la legitimidad de todo el proceso comunitario.
+Para evitarlo, es vital registrar accesos y monitorear el sistema en busca de anomalías a tiempo.
+Cuidar la casa por dentro exige proteger credenciales con contraseñas fuertes y doble factor de autenticación.
+Finalmente, usar conexiones seguras, HTTPS es el mínimo indispensable para blindar el canal de comunicación.
+En resumen, la seguridad digital no es un simple requisito técnico, es un derecho de los participantes.
